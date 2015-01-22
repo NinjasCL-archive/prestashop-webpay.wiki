@@ -2,7 +2,7 @@
 
 Este es la explicación del algoritmo que utiliza *validation.php* (el que se encuentra junto a *webpaykcc.php*)
 
-El plugin funciona utilizando los archivos dentro del directorio * lib-webpaykcc * y las funciones internas de prestashop.
+El plugin funciona utilizando los archivos dentro del directorio *lib-webpaykcc* y las funciones internas de prestashop.
 
 
 Las primeras líneas incluyen los archivos necesarios para el funcionamiento del plugin.
@@ -23,7 +23,7 @@ include_once (_PS_MODULE_DIR_ . 'webpaykcc/webpaykcc.php');
 
 ```
 
-Luego dentro del método * confirm() * se ejecuta toda la lógica que debe tener para validar el pago. Las primeras líneas son usadas para definir variables y métodos necesarios para la ejecución del algoritmo. Además de verificar si las variables necesarias tienen valores o están vacías.
+Luego dentro del método *confirm()* se ejecuta toda la lógica que debe tener para validar el pago. Las primeras líneas son usadas para definir variables y métodos necesarios para la ejecución del algoritmo. Además de verificar si las variables necesarias tienen valores o están vacías.
 
 Un método de utilidad es el definido en la línea 161. El cual permite obtener el monto total del carro de compra que está guardado en la base de datos de prestashop.
 
